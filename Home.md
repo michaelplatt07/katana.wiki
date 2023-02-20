@@ -1,3 +1,4 @@
+**This is currently a work in progress that is being written as I work on the compiler. I will try to make sure I don't have outdated info but writing out all the information I've learned takes time and there are parts of the compiler I haven't written yet. I will update the document as able and as time permits.**
 # Journey through making this compiler
 **Disclaimer:** I'm not a compiler developer and I'm doing this in about as hard a way as possible for a reason. I wanted full control over both the source code for the compiler and the output that is being created. As such, despite there being tools like LLVM that are written by people much smarter than me, I figured I would take a chance to chronicle my journey from never writing a compiler to an end result. Hopefully this will serve as a good starting point for future developers who are looking to make a compiler in the future
 
